@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kazan Emlak - Hayalinizdeki Evi Bulun</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#">
+                <i class="fas fa-home me-2"></i>Kazan Emlak
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Ana Sayfa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#properties">Emlaklar</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#agents">Danışmanlar</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Hakkımızda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">İletişim</a>
+                    </li>
+                    <li class="nav-item ms-2">
+                        <a class="btn btn-primary" href="#login">Giriş Yap</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay">
+            <div class="container">
+                <div class="row min-vh-100 align-items-center">
+                    <div class="col-lg-6">
+                        <h1 class="display-4 fw-bold text-white mb-4">
+                            Hayalinizdeki Evi Bulun
+                        </h1>
+                        <p class="lead text-white mb-5">
+                            Milyonlarca emlak seçeneği arasından size en uygun olanı bulalım. 
+                            Satılık ve kiralık konutlar için profesyonel hizmet.
+                        </p>
+                        <div class="d-flex gap-3">
+                            <a href="#search" class="btn btn-primary btn-lg">Emlak Ara</a>
+                            <a href="#properties" class="btn btn-outline-light btn-lg">Emlakları Gör</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section id="search" class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="card shadow-lg border-0">
+                        <div class="card-body p-4">
+                            <h3 class="text-center mb-4">Emlak Ara</h3>
+                            <form>
+                                <div class="row g-3">
+                                    <div class="col-md-3">
+                                        <select class="form-select">
+                                            <option selected>İşlem Türü</option>
+                                            <option>Satılık</option>
+                                            <option>Kiralık</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <select class="form-select">
+                                            <option selected>Emlak Türü</option>
+                                            <option>Daire</option>
+                                            <option>Villa</option>
+                                            <option>Müstakil Ev</option>
+                                            <option>Dubleks</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <select class="form-select">
+                                            <option selected>Şehir</option>
+                                            <option>İstanbul</option>
+                                            <option>Ankara</option>
+                                            <option>İzmir</option>
+                                            <option>Bursa</option>
+                                            <option>Antalya</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <button type="submit" class="btn btn-primary w-100">
+                                            <i class="fas fa-search me-2"></i>Ara
+                                        </button>
+                                    </div>
+                                </div>
+                                
+                                <div class="row g-3 mt-3">
+                                    <div class="col-md-2">
+                                        <select class="form-select">
+                                            <option selected>Yatak Odası</option>
+                                            <option>1+0</option>
+                                            <option>1+1</option>
+                                            <option>2+1</option>
+                                            <option>3+1</option>
+                                            <option>4+1</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-2">
+                                        <select class="form-select">
+                                            <option selected>Fiyat Aralığı</option>
+                                            <option>0 - 500.000 TL</option>
+                                            <option>500.000 - 1.000.000 TL</option>
+                                            <option>1.000.000 - 2.000.000 TL</option>
+                                            <option>2.000.000+ TL</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-2">
+                                        <input type="text" class="form-control" placeholder="Min. Alan (m²)">
+                                    </div>
+                                    <div class="col-md-2">
+                                        <input type="text" class="form-control" placeholder="Max. Alan (m²)">
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="balcony">
+                                            <label class="form-check-label" for="balcony">Balkon</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="checkbox" id="parking">
+                                            <label class="form-check-label" for="parking">Otopark</label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Places -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="fw-bold mb-3">Popüler Lokasyonlar</h2>
+                    <p class="text-muted">En çok tercih edilen lokasyonlardaki emlaklar</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="card location-card border-0 shadow-sm h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-map-marker-alt text-primary fa-3x mb-3"></i>
+                            <h5 class="fw-bold">İstanbul</h5>
+                            <p class="text-muted mb-2">1,250 Emlak</p>
+                            <a href="#" class="btn btn-outline-primary btn-sm">Görüntüle</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card location-card border-0 shadow-sm h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-map-marker-alt text-primary fa-3x mb-3"></i>
+                            <h5 class="fw-bold">Ankara</h5>
+                            <p class="text-muted mb-2">850 Emlak</p>
+                            <a href="#" class="btn btn-outline-primary btn-sm">Görüntüle</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card location-card border-0 shadow-sm h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-map-marker-alt text-primary fa-3x mb-3"></i>
+                            <h5 class="fw-bold">İzmir</h5>
+                            <p class="text-muted mb-2">650 Emlak</p>
+                            <a href="#" class="btn btn-outline-primary btn-sm">Görüntüle</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card location-card border-0 shadow-sm h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-map-marker-alt text-primary fa-3x mb-3"></i>
+                            <h5 class="fw-bold">Bursa</h5>
+                            <p class="text-muted mb-2">450 Emlak</p>
+                            <a href="#" class="btn btn-outline-primary btn-sm">Görüntüle</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Properties -->
+    <section id="properties" class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="fw-bold mb-3">Öne Çıkan Emlaklar</h2>
+                    <p class="text-muted">En güncel ve kaliteli emlak seçenekleri</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card property-card border-0 shadow-sm h-100">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" class="card-img-top" alt="Lüks Villa">
+                            <div class="property-badge">Satılık</div>
+                            <div class="property-price">₺2,500,000</div>
+                        </div>
+                        <div class="card-body p-4">
+                            <h5 class="card-title fw-bold">Lüks Villa</h5>
+                            <p class="text-muted mb-3">Beşiktaş, İstanbul</p>
+                            <div class="property-features d-flex justify-content-between mb-3">
+                                <span><i class="fas fa-bed me-1"></i>4 Yatak</span>
+                                <span><i class="fas fa-bath me-1"></i>3 Banyo</span>
+                                <span><i class="fas fa-ruler-combined me-1"></i>280m²</span>
+                            </div>
+                            <a href="#" class="btn btn-primary w-100">Detayları Gör</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="card property-card border-0 shadow-sm h-100">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2073&q=80" class="card-img-top" alt="Modern Daire">
+                            <div class="property-badge rent">Kiralık</div>
+                            <div class="property-price">₺8,500/ay</div>
+                        </div>
+                        <div class="card-body p-4">
+                            <h5 class="card-title fw-bold">Modern Daire</h5>
+                            <p class="text-muted mb-3">Kadıköy, İstanbul</p>
+                            <div class="property-features d-flex justify-content-between mb-3">
+                                <span><i class="fas fa-bed me-1"></i>2 Yatak</span>
+                                <span><i class="fas fa-bath me-1"></i>1 Banyo</span>
+                                <span><i class="fas fa-ruler-combined me-1"></i>120m²</span>
+                            </div>
+                            <a href="#" class="btn btn-primary w-100">Detayları Gör</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="card property-card border-0 shadow-sm h-100">
+                        <div class="property-image">
+                            <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" class="card-img-top" alt="Bahçeli Ev">
+                            <div class="property-badge">Satılık</div>
+                            <div class="property-price">₺1,800,000</div>
+                        </div>
+                        <div class="card-body p-4">
+                            <h5 class="card-title fw-bold">Bahçeli Ev</h5>
+                            <p class="text-muted mb-3">Çankaya, Ankara</p>
+                            <div class="property-features d-flex justify-content-between mb-3">
+                                <span><i class="fas fa-bed me-1"></i>3 Yatak</span>
+                                <span><i class="fas fa-bath me-1"></i>2 Banyo</span>
+                                <span><i class="fas fa-ruler-combined me-1"></i>180m²</span>
+                            </div>
+                            <a href="#" class="btn btn-primary w-100">Detayları Gör</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-outline-primary btn-lg">Tüm Emlakları Gör</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="fw-bold mb-3">Neden Bizi Seçmelisiniz?</h2>
+                    <p class="text-muted">Her adımda tam hizmet sunuyoruz</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="text-center">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-home fa-3x text-primary"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Geniş Emlak Yelpazesi</h5>
+                        <p class="text-muted">Binlerce emlak seçeneği arasından size en uygun olanı buluyoruz.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="text-center">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-shield-alt fa-3x text-primary"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Güvenilir Hizmet</h5>
+                        <p class="text-muted">Binlerce müşteri tarafından güvenilir olarak tercih ediliyoruz.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="text-center">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-handshake fa-3x text-primary"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Kolay Finansman</h5>
+                        <p class="text-muted">Finansman konusunda size yardımcı oluyoruz.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="text-center">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-map-marker-alt fa-3x text-primary"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Yanınızdayız</h5>
+                        <p class="text-muted">Türkiye'nin her yerinde hizmet veriyoruz.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agents Section -->
+    <section id="agents" class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="fw-bold mb-3">Danışmanlarımız</h2>
+                    <p class="text-muted">Size yardımcı olmak için buradayız</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="card agent-card border-0 shadow-sm text-center h-100">
+                        <div class="card-body p-4">
+                            <div class="agent-avatar mb-3">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" class="rounded-circle" width="80" height="80" alt="Ahmet Yılmaz">
+                            </div>
+                            <h5 class="fw-bold">Ahmet Yılmaz</h5>
+                            <p class="text-muted mb-3">Emlak Danışmanı</p>
+                            <div class="agent-contact">
+                                <a href="#" class="btn btn-outline-primary btn-sm me-2">
+                                    <i class="fas fa-phone"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-primary btn-sm">
+                                    <i class="fas fa-envelope"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="card agent-card border-0 shadow-sm text-center h-100">
+                        <div class="card-body p-4">
+                            <div class="agent-avatar mb-3">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" class="rounded-circle" width="80" height="80" alt="Ayşe Demir">
+                            </div>
+                            <h5 class="fw-bold">Ayşe Demir</h5>
+                            <p class="text-muted mb-3">Emlak Danışmanı</p>
+                            <div class="agent-contact">
+                                <a href="#" class="btn btn-outline-primary btn-sm me-2">
+                                    <i class="fas fa-phone"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-primary btn-sm">
+                                    <i class="fas fa-envelope"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="card agent-card border-0 shadow-sm text-center h-100">
+                        <div class="card-body p-4">
+                            <div class="agent-avatar mb-3">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" class="rounded-circle" width="80" height="80" alt="Mehmet Kaya">
+                            </div>
+                            <h5 class="fw-bold">Mehmet Kaya</h5>
+                            <p class="text-muted mb-3">Emlak Danışmanı</p>
+                            <div class="agent-contact">
+                                <a href="#" class="btn btn-outline-primary btn-sm me-2">
+                                    <i class="fas fa-phone"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-primary btn-sm">
+                                    <i class="fas fa-envelope"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="card agent-card border-0 shadow-sm text-center h-100">
+                        <div class="card-body p-4">
+                            <div class="agent-avatar mb-3">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" class="rounded-circle" width="80" height="80" alt="Fatma Öz">
+                            </div>
+                            <h5 class="fw-bold">Fatma Öz</h5>
+                            <p class="text-muted mb-3">Emlak Danışmanı</p>
+                            <div class="agent-contact">
+                                <a href="#" class="btn btn-outline-primary btn-sm me-2">
+                                    <i class="fas fa-phone"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-primary btn-sm">
+                                    <i class="fas fa-envelope"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="fw-bold mb-3">Müşteri Yorumları</h2>
+                    <p class="text-muted">Müşterilerimizden gelen yorumlar</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="card testimonial-card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <div class="testimonial-rating mb-3">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                            <p class="mb-3">"Harika bir deneyimdi! Hayalimdeki evi buldum ve süreç çok kolaydı."</p>
+                            <div class="d-flex align-items-center">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" class="rounded-circle me-3" width="50" height="50" alt="Zeynep Kaya">
+                                <div>
+                                    <h6 class="fw-bold mb-0">Zeynep Kaya</h6>
+                                    <small class="text-muted">İstanbul</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="card testimonial-card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <div class="testimonial-rating mb-3">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                            <p class="mb-3">"Profesyonel ekip ve kaliteli hizmet. Kesinlikle tavsiye ederim."</p>
+                            <div class="d-flex align-items-center">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" class="rounded-circle me-3" width="50" height="50" alt="Ali Demir">
+                                <div>
+                                    <h6 class="fw-bold mb-0">Ali Demir</h6>
+                                    <small class="text-muted">Ankara</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="card testimonial-card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <div class="testimonial-rating mb-3">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                            <p class="mb-3">"Çok memnun kaldım. Evimi satarken çok yardımcı oldular."</p>
+                            <div class="d-flex align-items-center">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" class="rounded-circle me-3" width="50" height="50" alt="Mehmet Öz">
+                                <div>
+                                    <h6 class="fw-bold mb-0">Mehmet Öz</h6>
+                                    <small class="text-muted">İzmir</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-4">İletişim</h2>
+                    <p class="text-muted mb-4">Bizimle iletişime geçin, size yardımcı olalım.</p>
+                    
+                    <div class="contact-info">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fas fa-map-marker-alt text-primary me-3 fa-lg"></i>
+                            <div>
+                                <h6 class="fw-bold mb-0">Adres</h6>
+                                <p class="text-muted mb-0">Bağdat Caddesi No:123, Kadıköy/İstanbul</p>
+                            </div>
+                        </div>
+                        
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fas fa-phone text-primary me-3 fa-lg"></i>
+                            <div>
+                                <h6 class="fw-bold mb-0">Telefon</h6>
+                                <p class="text-muted mb-0">+90 (212) 555 0123</p>
+                            </div>
+                        </div>
+                        
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fas fa-envelope text-primary me-3 fa-lg"></i>
+                            <div>
+                                <h6 class="fw-bold mb-0">E-posta</h6>
+                                <p class="text-muted mb-0">info@kazanemlak.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <form class="contact-form">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" placeholder="Adınız" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" placeholder="Soyadınız" required>
+                            </div>
+                            <div class="col-12">
+                                <input type="email" class="form-control" placeholder="E-posta Adresiniz" required>
+                            </div>
+                            <div class="col-12">
+                                <input type="tel" class="form-control" placeholder="Telefon Numaranız">
+                            </div>
+                            <div class="col-12">
+                                <textarea class="form-control" rows="5" placeholder="Mesajınız" required></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary btn-lg w-100">Mesaj Gönder</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3">Kazan Emlak</h5>
+                    <p class="text-muted">Hayalinizdeki evi bulmanız için profesyonel emlak hizmeti sunuyoruz.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Hızlı Linkler</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none">Ana Sayfa</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Emlaklar</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Hakkımızda</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">İletişim</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Hizmetler</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none">Satılık</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Kiralık</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Projeler</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Değerleme</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-4">
+                    <h6 class="fw-bold mb-3">Bülten</h6>
+                    <p class="text-muted mb-3">En güncel emlak haberleri için bültenimize abone olun.</p>
+                    <form class="d-flex">
+                        <input type="email" class="form-control me-2" placeholder="E-posta adresiniz">
+                        <button type="submit" class="btn btn-primary">Abone Ol</button>
+                    </form>
+                </div>
+            </div>
+            
+            <hr class="my-4">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">&copy; 2024 Kazan Emlak. Tüm hakları saklıdır.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-muted text-decoration-none me-3">Gizlilik Politikası</a>
+                    <a href="#" class="text-muted text-decoration-none">Kullanım Şartları</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html> 
